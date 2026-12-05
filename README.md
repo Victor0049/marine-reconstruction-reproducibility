@@ -6,11 +6,7 @@ field reconstruction study.
 
 ## Contents
 
-- `marine_reconstruction_paper.tex`: editable IEEE LaTeX manuscript.
-- `figures/`: figures referenced by the manuscript.
-- `figures_original/`: archived original figures before figure substitutions.
 - `reproducibility_bundle/`: data, baseline source code, scripts, and recorded metrics.
-- `build/marine_reconstruction_paper_compact.pdf`: five-page compiled manuscript.
 
 ## Reproduction notes
 
